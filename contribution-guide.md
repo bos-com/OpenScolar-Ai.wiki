@@ -4,7 +4,7 @@
 It allows you to view, edit, and run the project code offline</p>
 
 
-[ If you want a quick set up  view the demo video ](https://github.com/bos-com/Java-class-2025/wiki/Add-your-project) 
+[ If you want a quick set up  view the demo video ](https://youtu.be/jpU8UTaToQs) 
 
 * Click the  button written  code it's green colored .
  
