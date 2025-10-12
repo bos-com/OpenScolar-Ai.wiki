@@ -16,6 +16,6 @@ It allows you to view, edit, and run the project code offline</p>
 
 <img src="https://github.com/bos-com/Java-class-2025/blob/main/assets/cloned.png">
 
-##Congratulation✨✨ You archived step 1 .
+# Congratulation✨✨ You archived step 1 .
 
-<p>it's now time for adding you project</p>
+[ Add your project ](https://github.com/bos-com/Java-class-2025/wiki/Add-your-project)
