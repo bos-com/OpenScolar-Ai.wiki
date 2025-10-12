@@ -2,7 +2,10 @@
 # Step 1 : Cloning 
 <p>Cloning means making a local copy of a GitHub repository on your computer.
 It allows you to view, edit, and run the project code offline</p>
-<p>if you want a quick set up [ Add your project ](https://github.com/bos-com/Java-class-2025/wiki/Add-your-project) view the demo video </p>
+
+
+[ If you want a quick set up  view the demo video ](https://github.com/bos-com/Java-class-2025/wiki/Add-your-project) 
+
 * Click the  button written  code it's green colored .
  
 <img src="https://github.com/bos-com/Java-class-2025/blob/main/assets/clone.png">
