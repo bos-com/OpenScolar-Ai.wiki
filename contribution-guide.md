@@ -12,3 +12,10 @@ It allows you to view, edit, and run the project code offline</p>
 * chose a workorking directory eg : ``cd desktop`` 
 * Use  this command `` git clone  https://github.com/bos-com/Java-class-2025.git``
 * Once you are done cloning verify the folder name it should be `` Java-class-2025``
+
+
+<img src="https://github.com/bos-com/Java-class-2025/blob/main/assets/cloned.png">
+
+##Congratulation✨✨ You archived step 1 .
+
+<p>it's now time for adding you project</p>
